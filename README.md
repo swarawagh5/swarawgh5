@@ -1,14 +1,13 @@
 # swarawgh5
-# Hi, I'm Swara 👋
-
+# Hi, I'm Swara 
 Aerospace Engineering Student | Formula Student | Motorsport Analytics | AI + Data
 
 Currently building:
 
-🏎 Formula 1 engineering tools  
-📊 Telemetry dashboards  
-🤖 AI race engineering systems  
-🧠 Machine learning for race predictions  
+Formula 1 engineering tools  
+Telemetry dashboards  
+AI race engineering systems  
+Machine learning for race predictions  
 
 Goals:
 
